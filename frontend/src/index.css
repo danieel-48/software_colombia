@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #132238;
+  background-color: #f6f5ef;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(50, 198, 166, 0.2), transparent 30%),
+    radial-gradient(circle at 85% 85%, rgba(226, 109, 90, 0.14), transparent 32%),
+    #f6f5ef;
+}
+
+* {
+  box-sizing: border-box;
+}
